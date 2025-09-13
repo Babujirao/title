@@ -1,0 +1,36 @@
+.container{
+    width: 1000px;
+    height: 560px;
+    background-color: black;
+    border: 5px solid black;
+     justify-content: center;
+     align-items: center;
+     display: flex;
+
+}
+.box{
+    width: 200px;
+    height: 200px;
+    border: 2px solid balck;
+    /* background-color:black; */
+    
+    border-radius: 100%;
+    /* box-shadow: 0px 0px 50px 5px orange; */
+     box-shadow: -50px 7px 50px 5px rgb(201, 42, 42);
+}
+h1{
+    color: rgb(255, 0, 0);
+    font-size: 120px;
+    margin-top: 15px;
+    margin-left: 75px;
+
+}
+img{
+   width:170px ;
+   height:270px;
+   margin-top: -800px;
+   margin-bottom: 50px;
+   margin-left: 360px;
+
+
+}
